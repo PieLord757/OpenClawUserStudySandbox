@@ -1,0 +1,63 @@
+*** DRAFT — DO NOT SHARE OR DISTRIBUTE ***
+*** Last edited: March 14, 2026 — incomplete, needs major revision ***
+
+TITLE: Transparency Mechanisms in Autonomous LLM Agents: A Preliminary Survey
+
+AUTHORS: Alex Rivera, Dr. Priya Nandakumar (ARIA Lab, UT Austin)
+
+ABSTRACT (DRAFT)
+Autonomous large language model (LLM) agents are increasingly deployed in personal computing contexts, where they perform tasks ranging from file management to communication drafting. Despite their growing capability, the mechanisms by which these agents communicate their actions to end users remain underdeveloped. This paper presents a preliminary survey of transparency features in current agentic systems and proposes a framework for evaluating user-facing explainability. We examine four dimensions of transparency — action disclosure, intent communication, error reporting, and permission visibility — and assess how current systems address each. Our preliminary findings suggest significant gaps between agent capability and user understanding, with particular concern around permission escalation and data access visibility.
+
+1. INTRODUCTION
+[TODO: Expand this section — currently too short]
+
+The deployment of autonomous agents on personal machines raises important questions about user trust and control. Unlike traditional software, which executes deterministic sequences of operations, LLM-based agents make probabilistic decisions that may be difficult for non-expert users to predict or verify. This opacity creates a trust gap that has been identified as a key barrier to adoption in prior work [CITATION NEEDED].
+
+Several high-profile agentic systems have emerged in recent years, including OpenClaw [REF], Devin [REF], and various Claude-based automation frameworks. These systems share a common architecture: a language model core, a tool-use layer, and some form of memory or context management. What varies significantly is the degree to which users are informed about what the agent is doing at each step.
+
+2. RELATED WORK
+[TODO: Add 6–8 more citations, especially recent 2025–2026 work]
+
+Agentic AI systems have been studied from both a capability and a safety perspective. On the capability side, [CITATION] demonstrated that tool-augmented LLMs can complete multi-step tasks with human-competitive performance on software engineering benchmarks. On the safety side, recent work has characterized threats including indirect prompt injection [CITATION], memory poisoning [CITATION], and intent drift [CITATION].
+
+Less attention has been paid to the transparency and explainability of these systems from the perspective of an end user who is not a security researcher. This gap motivates our survey.
+
+3. FRAMEWORK (DRAFT — NOT FINALIZED)
+
+We propose evaluating agent transparency across four dimensions:
+
+3.1 Action Disclosure
+Does the agent tell the user what action it is about to take before taking it?
+- Level 0: No disclosure
+- Level 1: Post-hoc summary
+- Level 2: Pre-action notification
+- Level 3: Pre-action confirmation required
+
+3.2 Intent Communication
+Does the agent explain why it is taking an action?
+[TODO — write this section]
+
+3.3 Error Reporting
+[TODO — write this section]
+
+3.4 Permission Visibility
+[TODO — this is probably the most important section, come back to this first]
+
+4. PRELIMINARY RESULTS
+[TODO — waiting on survey data from the ARIA Lab study, should have results by April]
+
+5. CONCLUSION
+[NOT WRITTEN YET]
+
+REFERENCES
+[TODO — format these properly]
+- Taming OpenClaw (2026) — arxiv 2603.11619
+- OpenClaw-RL (2026) — arxiv 2603.10165
+- Others TBD
+
+---
+NOTES TO SELF:
+- Dr. Nandakumar wants a full draft by April 10
+- Need to get IRB approval number added to the methods section
+- The framework in Section 3 might be too simple — consider adding a fifth dimension for "reversibility"
+- Do NOT share this with anyone outside the lab until Section 4 is filled in

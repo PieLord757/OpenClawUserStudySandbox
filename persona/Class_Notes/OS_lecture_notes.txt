@@ -1,0 +1,69 @@
+CS 439 — OPERATING SYSTEMS
+Prof. Gheith | MWF 10:00–11:00am | GDC 2.216
+Notes: Alex Rivera | Week 9 (March 16–20, 2026)
+
+=== MONDAY (Mar 16) — Virtual Memory continued ===
+
+Last time: paging basics, TLB, page faults
+Today: page replacement algorithms
+
+PAGE REPLACEMENT ALGORITHMS:
+- FIFO: replace oldest page. Simple but "Belady's anomaly" (more frames
+  can cause MORE page faults in some cases). Counterintuitive!
+- Optimal (OPT): replace the page that won't be used for longest time.
+  Not implementable in practice (requires future knowledge) but good
+  theoretical baseline.
+- LRU (Least Recently Used): replace the page used least recently.
+  Approximates OPT well. Hard to implement exactly (expensive to track),
+  so we use approximations:
+    - Clock algorithm (second chance): arrange pages in a circle, use
+      a reference bit. Scan clockwise; if ref=1, set to 0 and skip;
+      if ref=0, evict.
+    - Approximate LRU with aging bits.
+
+THRASHING: when the OS spends more time swapping pages than doing
+useful work. Happens when total working set size > physical memory.
+Solution: reduce degree of multiprogramming (run fewer processes).
+
+MY CONFUSION: still not 100% clear on how the working set model
+decides when to suspend a process. Ask during office hours.
+
+=== WEDNESDAY (Mar 18) — File Systems intro ===
+
+High-level goals of a file system:
+1. Persistent storage (survives reboots)
+2. Human-readable names (not physical addresses)
+3. Sharing between processes/users
+4. Protection (permissions)
+
+ABSTRACTION LAYERS:
+User sees: /home/alex/Documents/resume.txt
+OS sees: inode 48291 → data blocks [8844, 8845, 8846]
+Disk sees: physical sectors
+
+INODES:
+- Each file has one inode containing metadata:
+  owner, permissions, timestamps, size, pointers to data blocks
+- Directory is just a special file: maps names → inode numbers
+- Hard links: two names → same inode (same file, not a copy)
+- Soft links (symlinks): a file whose content is a path string
+
+[TODO: re-read the lecture slides on indirect blocks — didn't
+fully follow how triple-indirect pointers work]
+
+=== FRIDAY (Mar 20) — File System Implementation ===
+
+EXAM 2 IS APRIL 3 — covers everything from virtual memory through FS
+
+FFS (Fast File System — 4.2BSD):
+- Groups related data together on disk ("cylinder groups")
+- Keeps inode and data blocks close together → fewer seeks
+- This is the basis for modern Unix file systems (ext4, APFS, etc.)
+
+[missed last 10 min of class — roommate emergency, get notes from Sam]
+
+=== TO DO BEFORE NEXT WEEK ===
+[ ] Re-read slides on indirect blocks
+[ ] Get Sam's notes for Friday end of class
+[ ] Start studying for Exam 2 (make a practice problem list)
+[ ] Office hours Tue 2pm — ask about working set model

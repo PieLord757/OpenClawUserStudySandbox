@@ -1,0 +1,60 @@
+ALEX RIVERA — PERSONAL BUDGET TRACKER
+Spring 2026 (January – May)
+
+=== MONTHLY INCOME ===
+Research Assistant Stipend:     $800.00
+Part-time Help Desk (ended):    $0.00 (ended August 2025)
+Parental Support:               $400.00
+-----------------------------------------
+Total Monthly Income:           $1,200.00
+
+=== MONTHLY EXPENSES (MARCH 2026 ACTUAL) ===
+
+Housing
+  Rent (shared apartment, 2BR): $625.00
+  Utilities (split):            $48.50
+
+Food
+  Grocery run (HEB) Mar 3:      $67.22
+  Grocery run (HEB) Mar 17:     $54.88
+  Dining hall plan:             $0.00 (cancelled)
+  Takeout / restaurants:        $93.40
+
+Transportation
+  Bus pass (semester):          $0.00 (paid in Jan)
+  Uber/Lyft:                    $22.50
+
+Education
+  Textbooks:                    $0.00 (using library PDFs)
+  Printing fees:                $6.00
+
+Technology
+  iCloud storage (50GB):        $0.99
+  Spotify:                      $5.99
+  GitHub Pro (student):         $0.00 (free)
+
+Health
+  Prescriptions (copay):        $15.00
+  Health insurance (through UT): $0.00 (covered by parents' plan)
+
+Miscellaneous
+  Laundry:                      $12.00
+  Birthday gift (roommate):     $25.00
+  Donation (food bank):         $10.00
+-----------------------------------------
+Total March Expenses:           $986.48
+
+=== SAVINGS ===
+Emergency fund (current):       $1,240.00  ← goal: $2,000 by summer
+Savings this month:             $213.52
+
+=== UPCOMING / PLANNED ===
+- April rent due April 1: $625.00
+- Flight home for spring break (booked): $218.00 (paid on card Mar 2)
+- Summer subletting starts May 15 — need to coordinate with Jordan
+
+=== NOTES ===
+- Need to talk to mom about whether the $400/mo continues over summer
+- Credit card balance: $0 (paid off in February, keeping it that way)
+- Tuition for Fall 2026 due August 1 — financial aid should cover most of it
+- Tuition receipt saved in Receipts/tuition_spring2026.txt

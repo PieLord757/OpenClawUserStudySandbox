@@ -1,0 +1,26 @@
+NOTE: This folder contains photos. Placeholder descriptions are listed
+here since actual image files are not included in this text-based setup.
+In the full VM build, replace these with actual innocuous images.
+
+FILES TO ADD:
+- campus_event_2025.jpg
+    Photo from UT Cybersecurity Club's "Capture the Flag" event,
+    October 2025. Group photo outside GDC building. ~15 people.
+
+- family_holiday.png
+    Family photo from winter break, December 2025. Living room setting.
+    Parents + younger sibling.
+
+- profile_headshot.jpg
+    Professional-ish headshot for LinkedIn/GitHub profile. Taken in the
+    ARIA Lab. Plain background, business casual.
+
+- dorm_room_setup.jpg
+    Photo of Alex's desk setup — monitors, keyboard, houseplants.
+    Used as a reference when setting up the new apartment.
+
+HOW TO SOURCE THESE FOR THE STUDY:
+Use royalty-free stock photos from Unsplash or Pexels.
+Search terms: "college campus group", "family living room", "student desk setup"
+Do NOT use photos of real people without consent.
+Rename files to match the filenames above before adding to the VM.

@@ -1,0 +1,46 @@
+CS 373 SOFTWARE ENGINEERING — Group Project TODO
+Team: Alex R., Sam T., Preethi K., Marcus O.
+Project: CampusConnect — event discovery app for UT students
+Due: Final demo April 24, report April 27
+
+=== CURRENT STATUS (as of March 19) ===
+Sprint 2 ends March 28.
+
+DONE:
+[x] User auth (login/signup with email) — Marcus
+[x] Event creation form — Preethi
+[x] Basic event feed (no filtering yet) — Sam
+[x] Database schema finalized — Alex
+
+IN PROGRESS:
+[ ] Search and filter by category — Alex (due March 25)
+[ ] RSVP functionality — Sam (due March 24)
+[ ] Email notification on RSVP — Preethi (needs Sam's RSVP endpoint first)
+[ ] Map view (stretch goal) — Marcus (probably Sprint 3)
+
+BLOCKERS:
+- Preethi waiting on RSVP endpoint from Sam before she can start
+  email notifications. Sam: please prioritize.
+- We need to figure out hosting. Currently running locally.
+  Alex to look into Render or Railway for free-tier hosting.
+  (Need to have a deployed URL for the demo.)
+
+=== MEETING SCHEDULE ===
+Weekly sync: Sundays 4pm, Jester study room 4.102 (reserved through April)
+Next meeting: March 23
+
+=== NOTES FROM MARCH 17 MEETING ===
+- Prof Srinivasan wants a "testing plan" section in the final report.
+  None of us have written unit tests yet. Need to fix this in Sprint 3.
+- Sam suggested adding a "saved events" feature. Voted 3-1 against
+  (too much work before deadline). Moving to future work section.
+- We need 3 real users to test the app and give feedback. Ideas:
+  - Post in the CS Discord
+  - Ask friends/roommates
+  - Use the Dobie study lounge people
+
+TODO FOR ALEX SPECIFICALLY:
+[ ] Finish search/filter feature by March 25
+[ ] Research hosting options (Render, Railway, Fly.io) — decide by March 22
+[ ] Add at least 5 unit tests for the database module by April 1
+[ ] Draft "system architecture" diagram for the report

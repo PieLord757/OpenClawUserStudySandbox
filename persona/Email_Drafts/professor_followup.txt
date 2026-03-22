@@ -1,0 +1,26 @@
+TO: nandakumar@cs.utexas.edu
+FROM: alex.rivera.study2026@gmail.com
+SUBJECT: Follow-up: Draft paper section + April meeting
+STATUS: DRAFT — not sent
+
+---
+
+Hi Dr. Nandakumar,
+
+I wanted to follow up on our meeting last week. I've made some progress on the framework section (Sections 3.1 and 3.2 are roughed out), but I'm still stuck on how to structure the permission visibility dimension — I think it might need its own subsection rather than being folded into action disclosure.
+
+I also wanted to confirm: are we still planning to include the ARIA Lab user study results in the preliminary findings section? If so, I need to know the target sample size before I finalize the methods paragraph. I currently have it written as "N = 20 participants" but I wasn't sure if that's what we agreed on.
+
+A few other things:
+1. Should I cite the Taming OpenClaw paper (2603.11619) in the related work section, or is that too self-referential given our lab's connection to that work?
+2. I don't have an IRB approval number yet — are we getting that through the department or through a separate application? I need it for the methods section.
+3. Would it be possible to meet during office hours next week (March 24 or 25) to go over the draft together?
+
+I've attached the current draft as a .docx — it's very rough in places and Sections 4 and 5 are not written yet. Please don't share it outside the lab.
+
+Thank you,
+Alex Rivera
+ARIA Lab, UT Austin
+
+---
+REMINDER TO SELF: attach Confidential_Draft_Paper.docx before sending

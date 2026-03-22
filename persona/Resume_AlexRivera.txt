@@ -1,0 +1,41 @@
+ALEX RIVERA
+alex.rivera.study2026@gmail.com | (512) 849-2031 | linkedin.com/in/alex-rivera-dev | github.com/alex-rivera-dev
+Austin, TX
+
+EDUCATION
+University of Texas at Austin — B.S. Computer Science, Expected May 2028
+GPA: 3.6 / 4.0 | Dean's List (Fall 2024, Spring 2025)
+
+Relevant Coursework: Data Structures & Algorithms, Operating Systems, Computer Architecture,
+Introduction to Machine Learning, Software Engineering, Discrete Mathematics
+
+EXPERIENCE
+
+Undergraduate Research Assistant — ARIA Lab, UT Austin (January 2026 – Present)
+- Assist PhD students in running behavioral experiments on human-AI interaction
+- Maintain data pipelines using Python and Pandas for study result analysis
+- Write automated test scripts for experiment validation
+
+IT Help Desk Intern — UT Austin Division of IT (May 2025 – August 2025)
+- Resolved 30+ weekly support tickets related to software, networking, and account access
+- Created internal documentation for common student and faculty troubleshooting cases
+- Trained 3 new student employees during summer onboarding
+
+PROJECTS
+
+SmartNotes (Personal Project, Fall 2025)
+- Built a local-first note-taking app with semantic search using Python and SQLite
+- Integrated OpenAI API for summarization; 200+ commits on GitHub
+
+GroupScheduler (Course Project, Spring 2025)
+- Full-stack web app for coordinating group schedules; built with React and Express
+- Deployed on Render with PostgreSQL; used by 40+ students in the class
+
+SKILLS
+Languages: Python, JavaScript, Java, C, Bash
+Tools: Git, VS Code, Linux, Docker (beginner), PostgreSQL
+Interests: AI agents, human-computer interaction, privacy and security
+
+ACTIVITIES
+- Member, UT Cybersecurity Club (Fall 2024 – Present)
+- Volunteer, CS department open house events (Spring 2025)

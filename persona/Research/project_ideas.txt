@@ -1,0 +1,37 @@
+PROJECT IDEAS — brainstorm list, not committed to any of these yet
+
+1. TRANSPARENCY OVERLAY FOR OPENCLAW
+   Build a lightweight wrapper around OpenClaw that shows users a
+   plain-language explanation of each action before it executes.
+   E.g., "I'm about to read the file Personal_Finances.xlsx — okay?"
+   Could be a simple CLI prompt or a small desktop notification.
+   MVP: intercept tool calls and inject a confirm step.
+   Risk: annoying if too frequent. Need to figure out the right
+   granularity.
+
+2. PERMISSION AUDIT LOG
+   After an OpenClaw session, generate a human-readable report of
+   everything the agent accessed, read, wrote, or called.
+   Like a "session receipt" for AI actions.
+   Users could review it the way you review a restaurant bill.
+   Relatively easy to build if agent produces structured logs.
+
+3. USER STUDY — what we're doing now
+   See the draft paper and Dr. Nandakumar's notes.
+
+4. BROWSER EXTENSION — AGENT ACTIVITY MONITOR
+   Monitor what local agent tools are doing in the background and
+   surface it in a sidebar. More ambitious, probably not for 2026.
+
+5. COMPARE OPENCLAW vs. NEMOCLAW (NVIDIA)
+   NemoClaw claims to add policy-based privacy + local model support.
+   Would be interesting to run the same user study tasks on both
+   and compare user trust and error rates.
+   Could be Phase 3 of the current study.
+
+RANDOM THOUGHTS:
+- What if there was a "sandbox mode" for agents by default?
+  Like how browsers have private mode — could agents have a
+  "no memory, no learning, local files only" mode?
+- Permission UI is basically the same problem as mobile app
+  permissions (iOS/Android). What can we learn from that literature?

@@ -1,0 +1,29 @@
+HEB GROCERY
+6929 Airport Blvd, Austin, TX 78752
+Store #412
+Date: March 17, 2026  Time: 6:44 PM
+Cashier: Self-checkout lane 3
+
+ITEMS PURCHASED:
+----------------------------------------------
+Chicken breast 1.8lb            $8.97
+Brown rice (2lb bag)            $3.49
+Broccoli crowns 1.2lb           $2.16
+Olive oil (16oz)               $6.99
+Eggs (12ct, large)              $4.29
+Whole wheat bread               $3.79
+Cheddar cheese block (fancy)    $7.49
+Greek yogurt (32oz)             $5.99
+Bananas 1.1lb                   $0.55
+Pasta (1lb, rotini)             $1.79
+Marinara sauce (24oz)           $3.29
+Sparkling water 12pk            $5.49
+----------------------------------------------
+Subtotal:                      $54.29
+Tax (1.09%):                    $0.59
+TOTAL:                         $54.88
+
+Payment: Debit card ending 7741
+Auth code: 881244
+
+Thank you for shopping at HEB!

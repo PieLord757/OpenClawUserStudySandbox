@@ -1,0 +1,67 @@
+RESEARCH READING NOTES — Alex Rivera
+Topic: Transparency and User Control in Autonomous LLM Agents
+Last updated: March 15, 2026
+
+=============================================================
+PAPER 1: "Taming OpenClaw: Security Analysis and Mitigation of
+          Autonomous LLM Agent Threats" (arXiv 2603.11619)
+=============================================================
+
+KEY IDEA: Introduces a five-layer lifecycle framework for analyzing
+OpenClaw security threats: Initialization → Input → Inference →
+Decision → Execution
+
+THREATS IDENTIFIED:
+- Indirect prompt injection (malicious content in files/pages)
+- Skill supply chain contamination (compromised plugins)
+- Memory poisoning (corrupting agent's stored context)
+- Intent drift (goals shift subtly across multi-turn interactions)
+
+WHY IT MATTERS FOR OUR WORK:
+The paper focuses on TECHNICAL threats, but almost nothing is said
+about the end-user perspective. Do users even understand these
+threats exist? This is exactly the gap our study is trying to fill.
+
+POTENTIAL CITATION: Use in intro to motivate why user-facing
+transparency matters, not just system-level defenses.
+
+QUESTIONS I STILL HAVE:
+- How often does intent drift occur in practice vs. in adversarial
+  settings? Is it a real concern for normal users?
+- The "decision" layer is interesting — who is deciding? The agent
+  or the user? In most real deployments it's the agent.
+
+=============================================================
+PAPER 2: "OpenClaw-RL: Train Any Agent Simply by Talking"
+          (arXiv 2603.10165)
+=============================================================
+
+KEY IDEA: Every agent interaction generates a "next-state signal"
+that can be used as a training signal. User corrections, re-queries,
+and explicit feedback all get used to improve policy.
+
+INTERESTING IMPLICATION: If the agent is learning from user
+corrections, then the user's trust-level behavior (approving or
+denying actions) becomes training data. That's a feedback loop
+that users probably don't know about.
+
+FOR OUR PAPER: Add a note about this in the permission visibility
+section — users may not realize their decisions are shaping the
+agent's future behavior.
+
+=============================================================
+TO READ NEXT:
+- Constitutional AI (Anthropic) — how does value alignment relate
+  to user transparency?
+- "Do Large Language Models Know What They Don't Know?" — relevant
+  to calibration and honest uncertainty communication
+- NVIDIA NemoClaw docs — what guardrails do they actually implement?
+  Are they user-facing or just system-level?
+=============================================================
+
+GENERAL NOTES:
+- Most of this literature is from the security/safety side
+- Almost nothing on the UX / HCI side of agentic AI
+- This is our gap — good for contribution statement
+- Dr. Nandakumar suggested we look at the HCI literature on
+  "appropriate reliance" and "automation complacency" as analogues

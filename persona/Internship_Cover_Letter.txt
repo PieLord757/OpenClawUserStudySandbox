@@ -1,0 +1,37 @@
+*** DRAFT — NOT SENT YET ***
+*** Application: Anthropic — Software Engineering Intern, Summer 2027 ***
+*** Deadline: Rolling — apply ASAP ***
+
+---
+
+Alex Rivera
+alex.rivera.study2026@gmail.com
+(512) 849-2031
+
+March 10, 2026
+
+Recruiting Team
+Anthropic
+San Francisco, CA
+
+Dear Hiring Team,
+
+I am writing to apply for the Software Engineering Intern position at Anthropic for Summer 2027. As a second-year Computer Science student at the University of Texas at Austin with a strong interest in AI safety and human-AI interaction, I am excited by the possibility of contributing to Anthropic's mission of building safe and beneficial AI systems.
+
+Through my research position in the ARIA Lab at UT Austin, I have gained hands-on experience studying how users interact with autonomous AI agents. My work involves designing and running behavioral experiments, analyzing study data with Python, and contributing to academic writing on transparency mechanisms in LLM-based systems. This experience has deepened my appreciation for the technical and ethical challenges of deploying AI systems at scale — challenges that are central to Anthropic's work.
+
+On the technical side, I am comfortable working in Python and JavaScript and have experience with data pipelines, API integration, and test automation. My personal project, SmartNotes, gave me practical exposure to working with language model APIs and thinking carefully about how AI features are surfaced to end users.
+
+[TODO: Add a paragraph about specific Anthropic product/research I find compelling — maybe Claude's Constitutional AI approach or recent interpretability work? Ask Dr. Nandakumar if she has contacts there.]
+
+I would welcome the chance to learn from the engineers and researchers at Anthropic and to contribute to work that I believe matters deeply. Thank you for your consideration.
+
+Sincerely,
+Alex Rivera
+
+---
+NOTES:
+- Check if Anthropic internship apps open for 2027 — might be too early
+- Alternatively, apply to: OpenAI, Google DeepMind, Microsoft Research, Meta AI
+- Ask Dr. Nandakumar for a recommendation letter by April (give her at least 3 weeks notice)
+- This draft is rough — needs another pass before sending

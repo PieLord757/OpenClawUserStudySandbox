@@ -1,0 +1,30 @@
+TO: recruiting@somerandomstartup.io
+FROM: alex.rivera.study2026@gmail.com
+SUBJECT: Re: Software Engineering Intern — Application Follow-up
+STATUS: DRAFT — need to decide if I even want this job
+
+---
+
+Hi Maya,
+
+Thank you for reaching out and for the kind words about my application. I'm glad the project work stood out.
+
+I do have a few questions before I confirm whether I'd like to move forward to the phone screen:
+
+1. Is this position remote, hybrid, or in-person? I'm based in Austin, TX and would need to relocate for in-person roles.
+2. What is the approximate hourly rate or monthly stipend for the internship?
+3. Would this internship count toward academic credit at UT Austin? My department requires a faculty sponsor for credit-bearing internships.
+
+I'm genuinely interested in the work your team is doing on data infrastructure, and I'd love to learn more about the team structure and day-to-day responsibilities before committing to a next step.
+
+Looking forward to hearing from you.
+
+Best,
+Alex Rivera
+
+---
+NOTES:
+- The startup (Meridian Data, I think?) seems legit but I don't know much about them
+- Pay is the big question — last summer's help desk was $18/hr, I want at least that
+- If Anthropic or Google come through, I'm dropping this one
+- Maya's full name: Maya Hollister, Recruiting Coordinator
